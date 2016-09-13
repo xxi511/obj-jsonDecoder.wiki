@@ -1,5 +1,5 @@
 This is NSObject category
-It is easy to use
+It is easy to use    
     json01Model *_json01Model = [[json01Model alloc]init];
     [_json01Model setValueByDic:dic];
 
